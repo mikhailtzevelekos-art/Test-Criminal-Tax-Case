@@ -1,0 +1,7 @@
+markdown-it-py
+numpy
+pydantic>=2
+pytest
+sentence-transformers
+tiktoken
+
